@@ -154,6 +154,7 @@ class ComposerStaticInit76f5c9e1ed7e25d6c7d61bcf16447cd9
         'Reepay\\Checkout\\Tokens\\TokenReepayMS' => __DIR__ . '/../..' . '/includes/Tokens/TokenReepayMS.php',
         'Reepay\\Checkout\\Tokens\\TokenReepayVR' => __DIR__ . '/../..' . '/includes/Tokens/TokenReepayVR.php',
         'Reepay\\Checkout\\Utils\\EmojiRemover' => __DIR__ . '/../..' . '/includes/Utils/EmojiRemover.php',
+        'Reepay\\Checkout\\Utils\\LogBudget' => __DIR__ . '/../..' . '/includes/Utils/LogBudget.php',
         'Reepay\\Checkout\\Utils\\LogRedactor' => __DIR__ . '/../..' . '/includes/Utils/LogRedactor.php',
         'Reepay\\Checkout\\Utils\\LoggingTrait' => __DIR__ . '/../..' . '/includes/Utils/LoggingTrait.php',
         'Reepay\\Checkout\\Utils\\MetaField' => __DIR__ . '/../..' . '/includes/Utils/MetaField.php',

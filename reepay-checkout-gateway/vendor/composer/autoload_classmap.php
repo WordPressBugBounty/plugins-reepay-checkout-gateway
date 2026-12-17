@@ -124,6 +124,7 @@ return array(
     'Reepay\\Checkout\\Tokens\\TokenReepayMS' => $baseDir . '/includes/Tokens/TokenReepayMS.php',
     'Reepay\\Checkout\\Tokens\\TokenReepayVR' => $baseDir . '/includes/Tokens/TokenReepayVR.php',
     'Reepay\\Checkout\\Utils\\EmojiRemover' => $baseDir . '/includes/Utils/EmojiRemover.php',
+    'Reepay\\Checkout\\Utils\\LogBudget' => $baseDir . '/includes/Utils/LogBudget.php',
     'Reepay\\Checkout\\Utils\\LogRedactor' => $baseDir . '/includes/Utils/LogRedactor.php',
     'Reepay\\Checkout\\Utils\\LoggingTrait' => $baseDir . '/includes/Utils/LoggingTrait.php',
     'Reepay\\Checkout\\Utils\\MetaField' => $baseDir . '/includes/Utils/MetaField.php',
